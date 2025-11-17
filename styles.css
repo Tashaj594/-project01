@@ -1,0 +1,53 @@
+
+/* Header styling: dark background, centered text */
+header {
+  background: #333;
+  color: #fff;
+  padding: 1em 0;
+  text-align: center;
+}
+/* Navigation list items displayed horizontally */
+nav li {
+  display: inline;
+  margin: 0 1em;
+}
+/* Navigation links styled white with no underline */
+nav a {
+  color: #fff;
+  text-decoration: none;
+}
+
+main {
+  padding: 2em;
+}
+/* Adds spacing between each section */
+section {
+  margin-bottom: 2em;
+}
+/* Box styling around each candidate */
+.candidate {
+  border: 1px solid #ccc;
+  padding: 1em;
+  margin-bottom: 1em;
+}
+
+.candidate img {
+  max-width: 200px;
+  display: block;
+  margin-bottom: 1.5em;
+}
+
+.party.democrat {
+  color: #0066ff;
+}
+
+.party.republican {
+  color: #ff0000;
+}
+
+footer {
+  background: #f4f4f4;
+  text-align: center;
+  padding: 1em 0;
+  border-top: 1px solid #ccc;
+}
